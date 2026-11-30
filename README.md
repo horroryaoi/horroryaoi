@@ -12,7 +12,7 @@
 
 
 
-<div id="text" align="center"> ⠀  <a href="https://github.com/coldatIantic"><sub>boyfriend</a> 
+<div id="text" align="center"> ⠀  <a href="https://github.com/coldatIantic"><sub>cutie</a> 
 
 
     
