@@ -1,28 +1,4 @@
-<div align="center">
-    
-<sub>19 yo   male  
 
-
- <a href="https://mybrainirotting.atabook.org/"><sub>ata</a>
-
-
-
-<img width="300"  alt="HNzQQeva0AATFMo-removebg-preview" src="https://github.com/user-attachments/assets/3605e62c-404d-4d69-bc89-8c1c2685d764" />
-
-
-
-
-<div id="text" align="center"> ⠀  <a href="https://github.com/coldatIantic"><sub>cutie</a> 
-
-
-    
- 
-<details>
-  <summary><small>ㅤㅤ( ꈍᴗꈍ)
-
-</summary>
-  <p></p>
-      
 
   
 ㅤ
